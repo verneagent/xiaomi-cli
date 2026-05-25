@@ -1,0 +1,1 @@
+{"name":"xiaomi-cli","version":"1.0.0","description":"Xiaomi MiWiFi router CLI tool","bin":{"xiaomi":"./xiaomi.js"}}
